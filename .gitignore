@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+.wrangler/
+.cloudflare/
+
+# Local environment & logs
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+
+# Editor & OS metadata
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
